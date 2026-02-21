@@ -1,0 +1,42 @@
+{
+  "scriptId": "334",
+  "url": "file:///app/tests/testUtils.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 1107, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "makeJsonRequest",
+      "ranges": [
+        { "startOffset": 96, "endOffset": 459, "count": 7 },
+        { "startOffset": 267, "endOffset": 315, "count": 2 },
+        { "startOffset": 416, "endOffset": 427, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "truncateDb",
+      "ranges": [{ "startOffset": 481, "endOffset": 665, "count": 3 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getApp",
+      "ranges": [
+        { "startOffset": 683, "endOffset": 898, "count": 3 },
+        { "startOffset": 732, "endOffset": 816, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "json",
+      "ranges": [
+        { "startOffset": 914, "endOffset": 1049, "count": 3 },
+        { "startOffset": 1007, "endOffset": 1013, "count": 0 },
+        { "startOffset": 1019, "endOffset": 1047, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    }
+  ]
+}

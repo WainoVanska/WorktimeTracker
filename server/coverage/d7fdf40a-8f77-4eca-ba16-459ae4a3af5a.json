@@ -1,0 +1,333 @@
+{
+  "scriptId": "362",
+  "url": "file:///deno-dir/npm/registry.npmjs.org/postgres/3.4.7/src/index.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 15372, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "parse",
+      "ranges": [{ "startOffset": 680, "endOffset": 694, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "serialize",
+      "ranges": [{ "startOffset": 734, "endOffset": 751, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "Postgres",
+      "ranges": [
+        { "startOffset": 785, "endOffset": 10617, "count": 10 },
+        { "startOffset": 889, "endOffset": 927, "count": 5 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1277, "endOffset": 1338, "count": 55 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "get parameters",
+      "ranges": [{ "startOffset": 1396, "endOffset": 1442, "count": 10 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "Sql",
+      "ranges": [{ "startOffset": 1641, "endOffset": 3321, "count": 10 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1741, "endOffset": 1839, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "typed",
+      "ranges": [{ "startOffset": 1999, "endOffset": 2074, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "sql",
+      "ranges": [
+        { "startOffset": 2080, "endOffset": 2445, "count": 11 },
+        { "startOffset": 2231, "endOffset": 2420, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "unsafe",
+      "ranges": [{ "startOffset": 2451, "endOffset": 2801, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "file",
+      "ranges": [{ "startOffset": 2807, "endOffset": 3317, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "listen",
+      "ranges": [{ "startOffset": 3325, "endOffset": 4899, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "notify",
+      "ranges": [{ "startOffset": 4903, "endOffset": 5020, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "reserve",
+      "ranges": [{ "startOffset": 5024, "endOffset": 5706, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "begin",
+      "ranges": [{ "startOffset": 5710, "endOffset": 7736, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "move",
+      "ranges": [
+        { "startOffset": 7740, "endOffset": 7918, "count": 56 },
+        { "startOffset": 7851, "endOffset": 7872, "count": 10 },
+        { "startOffset": 7879, "endOffset": 7901, "count": 46 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "json",
+      "ranges": [{ "startOffset": 7922, "endOffset": 7978, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "array",
+      "ranges": [{ "startOffset": 7982, "endOffset": 8183, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "handler",
+      "ranges": [
+        { "startOffset": 8187, "endOffset": 8519, "count": 10 },
+        { "startOffset": 8235, "endOffset": 8311, "count": 0 },
+        { "startOffset": 8340, "endOffset": 8438, "count": 5 },
+        { "startOffset": 8438, "endOffset": 8487, "count": 0 },
+        { "startOffset": 8494, "endOffset": 8515, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "go",
+      "ranges": [
+        { "startOffset": 8523, "endOffset": 8622, "count": 5 },
+        { "startOffset": 8581, "endOffset": 8596, "count": 3 },
+        { "startOffset": 8603, "endOffset": 8618, "count": 2 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "cancel",
+      "ranges": [{ "startOffset": 8626, "endOffset": 9068, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "end",
+      "ranges": [
+        { "startOffset": 9072, "endOffset": 9538, "count": 6 },
+        { "startOffset": 9140, "endOffset": 9153, "count": 0 },
+        { "startOffset": 9385, "endOffset": 9417, "count": 0 },
+        { "startOffset": 9446, "endOffset": 9481, "count": 3 },
+        { "startOffset": 9482, "endOffset": 9486, "count": 3 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [
+        { "startOffset": 9234, "endOffset": 9307, "count": 6 },
+        { "startOffset": 9256, "endOffset": 9307, "count": 3 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 9344, "endOffset": 9356, "count": 33 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 9508, "endOffset": 9533, "count": 6 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "close",
+      "ranges": [{ "startOffset": 9542, "endOffset": 9623, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "destroy",
+      "ranges": [{ "startOffset": 9627, "endOffset": 9845, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "connect",
+      "ranges": [{ "startOffset": 9849, "endOffset": 9939, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "onend",
+      "ranges": [{ "startOffset": 9943, "endOffset": 9985, "count": 33 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "onopen",
+      "ranges": [
+        { "startOffset": 9989, "endOffset": 10396, "count": 10 },
+        { "startOffset": 10066, "endOffset": 10190, "count": 0 },
+        { "startOffset": 10191, "endOffset": 10203, "count": 0 },
+        { "startOffset": 10205, "endOffset": 10370, "count": 0 },
+        { "startOffset": 10377, "endOffset": 10392, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "onclose",
+      "ranges": [
+        { "startOffset": 10400, "endOffset": 10615, "count": 3 },
+        { "startOffset": 10481, "endOffset": 10516, "count": 0 },
+        { "startOffset": 10537, "endOffset": 10561, "count": 0 },
+        { "startOffset": 10581, "endOffset": 10611, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "parseOptions",
+      "ranges": [
+        { "startOffset": 10619, "endOffset": 13547, "count": 10 },
+        { "startOffset": 10657, "endOffset": 10668, "count": 5 },
+        { "startOffset": 10674, "endOffset": 10749, "count": 5 },
+        { "startOffset": 10749, "endOffset": 10773, "count": 0 },
+        { "startOffset": 10774, "endOffset": 10777, "count": 5 },
+        { "startOffset": 10778, "endOffset": 10781, "count": 0 },
+        { "startOffset": 10783, "endOffset": 10788, "count": 5 },
+        { "startOffset": 10935, "endOffset": 10944, "count": 5 },
+        { "startOffset": 10945, "endOffset": 10957, "count": 5 },
+        { "startOffset": 10958, "endOffset": 10973, "count": 5 },
+        { "startOffset": 10974, "endOffset": 10987, "count": 5 },
+        { "startOffset": 10988, "endOffset": 11002, "count": 0 },
+        { "startOffset": 11025, "endOffset": 11036, "count": 5 },
+        { "startOffset": 11037, "endOffset": 11050, "count": 5 },
+        { "startOffset": 11051, "endOffset": 11058, "count": 0 },
+        { "startOffset": 11081, "endOffset": 11094, "count": 5 },
+        { "startOffset": 11095, "endOffset": 11110, "count": 5 },
+        { "startOffset": 11111, "endOffset": 11128, "count": 5 },
+        { "startOffset": 11129, "endOffset": 11142, "count": 5 },
+        { "startOffset": 11143, "endOffset": 11158, "count": 0 },
+        { "startOffset": 11175, "endOffset": 11197, "count": 0 },
+        { "startOffset": 11214, "endOffset": 11266, "count": 0 },
+        { "startOffset": 11284, "endOffset": 11390, "count": 0 },
+        { "startOffset": 11447, "endOffset": 11477, "count": 0 },
+        { "startOffset": 12046, "endOffset": 12052, "count": 0 },
+        { "startOffset": 12053, "endOffset": 12096, "count": 5 },
+        { "startOffset": 12140, "endOffset": 12146, "count": 0 },
+        { "startOffset": 12147, "endOffset": 12208, "count": 5 },
+        { "startOffset": 12239, "endOffset": 12294, "count": 5 },
+        { "startOffset": 12265, "endOffset": 12294, "count": 0 },
+        { "startOffset": 12329, "endOffset": 12336, "count": 5 },
+        { "startOffset": 12337, "endOffset": 12369, "count": 5 },
+        { "startOffset": 12370, "endOffset": 12387, "count": 5 },
+        { "startOffset": 12388, "endOffset": 12395, "count": 0 },
+        { "startOffset": 12454, "endOffset": 12467, "count": 5 },
+        { "startOffset": 12468, "endOffset": 12483, "count": 5 },
+        { "startOffset": 12484, "endOffset": 12501, "count": 5 },
+        { "startOffset": 12502, "endOffset": 12507, "count": 0 },
+        { "startOffset": 12954, "endOffset": 12970, "count": 5 },
+        { "startOffset": 13129, "endOffset": 13134, "count": 5 },
+        { "startOffset": 13399, "endOffset": 13426, "count": 5 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 10875, "endOffset": 10903, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 12075, "endOffset": 12095, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 12169, "endOffset": 12207, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [
+        { "startOffset": 12555, "endOffset": 12874, "count": 65 },
+        { "startOffset": 12603, "endOffset": 12609, "count": 0 },
+        { "startOffset": 12633, "endOffset": 12702, "count": 0 },
+        { "startOffset": 12791, "endOffset": 12810, "count": 5 },
+        { "startOffset": 12821, "endOffset": 12829, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 13033, "endOffset": 13086, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "tsa",
+      "ranges": [
+        { "startOffset": 13549, "endOffset": 13865, "count": 5 },
+        { "startOffset": 13697, "endOffset": 13779, "count": 0 },
+        { "startOffset": 13793, "endOffset": 13864, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "backoff",
+      "ranges": [{ "startOffset": 13867, "endOffset": 13966, "count": 3 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "max_lifetime",
+      "ranges": [{ "startOffset": 13968, "endOffset": 14035, "count": 50 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "parseTransform",
+      "ranges": [
+        { "startOffset": 14037, "endOffset": 14495, "count": 5 },
+        { "startOffset": 14162, "endOffset": 14172, "count": 0 },
+        { "startOffset": 14184, "endOffset": 14200, "count": 0 },
+        { "startOffset": 14221, "endOffset": 14235, "count": 0 },
+        { "startOffset": 14298, "endOffset": 14307, "count": 0 },
+        { "startOffset": 14318, "endOffset": 14333, "count": 0 },
+        { "startOffset": 14353, "endOffset": 14366, "count": 0 },
+        { "startOffset": 14425, "endOffset": 14432, "count": 0 },
+        { "startOffset": 14441, "endOffset": 14454, "count": 0 },
+        { "startOffset": 14472, "endOffset": 14483, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "parseUrl",
+      "ranges": [
+        { "startOffset": 14497, "endOffset": 15160, "count": 5 },
+        { "startOffset": 14533, "endOffset": 14559, "count": 0 },
+        { "startOffset": 14608, "endOffset": 15154, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "osUsername",
+      "ranges": [{ "startOffset": 15162, "endOffset": 15371, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

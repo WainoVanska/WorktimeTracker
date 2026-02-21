@@ -1,0 +1,36 @@
+{
+  "scriptId": "382",
+  "url": "file:///app/controllers/concentrationController.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 1700, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "isPlainObject",
+      "ranges": [{ "startOffset": 110, "endOffset": 173, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "parseNonNegativeInt",
+      "ranges": [{ "startOffset": 298, "endOffset": 390, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "parseScores",
+      "ranges": [{ "startOffset": 413, "endOffset": 570, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "createOrUpdate",
+      "ranges": [{ "startOffset": 596, "endOffset": 1391, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "getCurrent",
+      "ranges": [{ "startOffset": 1413, "endOffset": 1658, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

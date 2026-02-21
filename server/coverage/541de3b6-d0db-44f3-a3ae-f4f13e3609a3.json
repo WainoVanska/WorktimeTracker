@@ -1,0 +1,31 @@
+{
+  "scriptId": "386",
+  "url": "file:///app/repositories/authRepository.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 928, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "findUserForLogin",
+      "ranges": [{ "startOffset": 84, "endOffset": 256, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "findUserIdByEmail",
+      "ranges": [{ "startOffset": 285, "endOffset": 433, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "createUser",
+      "ranges": [{ "startOffset": 455, "endOffset": 678, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "updatePasswordHash",
+      "ranges": [{ "startOffset": 708, "endOffset": 845, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

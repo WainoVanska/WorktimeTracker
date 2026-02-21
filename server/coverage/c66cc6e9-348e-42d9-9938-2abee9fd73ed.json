@@ -1,0 +1,16 @@
+{
+  "scriptId": "377",
+  "url": "file:///app/app.js?ts=1766062179877",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 916, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 585, "endOffset": 616, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

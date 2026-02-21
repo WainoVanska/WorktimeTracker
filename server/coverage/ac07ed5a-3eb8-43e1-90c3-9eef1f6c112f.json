@@ -1,0 +1,16 @@
+{
+  "scriptId": "374",
+  "url": "file:///deno-dir/npm/registry.npmjs.org/postgres/3.4.7/src/large.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 2133, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "largeObject",
+      "ranges": [{ "startOffset": 44, "endOffset": 2132, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

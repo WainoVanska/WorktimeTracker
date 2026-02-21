@@ -1,0 +1,63 @@
+{
+  "scriptId": "381",
+  "url": "file:///app/controllers/authController.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 2550, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "isNonEmptyString",
+      "ranges": [{ "startOffset": 221, "endOffset": 272, "count": 8 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "isValidEmail",
+      "ranges": [
+        { "startOffset": 296, "endOffset": 414, "count": 4 },
+        { "startOffset": 341, "endOffset": 354, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "isReasonablePassword",
+      "ranges": [{ "startOffset": 446, "endOffset": 510, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "login",
+      "ranges": [
+        { "startOffset": 527, "endOffset": 1718, "count": 2 },
+        { "startOffset": 718, "endOffset": 789, "count": 0 },
+        { "startOffset": 865, "endOffset": 920, "count": 0 },
+        { "startOffset": 1015, "endOffset": 1047, "count": 0 },
+        { "startOffset": 1064, "endOffset": 1098, "count": 0 },
+        { "startOffset": 1100, "endOffset": 1339, "count": 0 },
+        { "startOffset": 1357, "endOffset": 1412, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 582, "endOffset": 592, "count": 0 }],
+      "isBlockCoverage": false
+    },
+    {
+      "functionName": "register",
+      "ranges": [
+        { "startOffset": 1738, "endOffset": 2519, "count": 2 },
+        { "startOffset": 1930, "endOffset": 2001, "count": 0 },
+        { "startOffset": 2029, "endOffset": 2100, "count": 0 },
+        { "startOffset": 2171, "endOffset": 2232, "count": 0 },
+        { "startOffset": 2324, "endOffset": 2379, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1793, "endOffset": 1803, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

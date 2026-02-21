@@ -1,0 +1,31 @@
+{
+  "scriptId": "332",
+  "url": "file:///app/tests/concentration_test.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 2423, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "registerAndLogin",
+      "ranges": [{ "startOffset": 165, "endOffset": 586, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fn",
+      "ranges": [{ "startOffset": 704, "endOffset": 999, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fn",
+      "ranges": [{ "startOffset": 1152, "endOffset": 1833, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fn",
+      "ranges": [{ "startOffset": 1958, "endOffset": 2417, "count": 1 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

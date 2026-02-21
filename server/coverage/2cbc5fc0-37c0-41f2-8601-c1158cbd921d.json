@@ -1,0 +1,44 @@
+{
+  "scriptId": "371",
+  "url": "file:///deno-dir/npm/registry.npmjs.org/postgres/3.4.7/src/queue.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 541, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "Queue",
+      "ranges": [{ "startOffset": 22, "endOffset": 540, "count": 135 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "get length",
+      "ranges": [{ "startOffset": 112, "endOffset": 163, "count": 113 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "remove",
+      "ranges": [
+        { "startOffset": 177, "endOffset": 301, "count": 54 },
+        { "startOffset": 254, "endOffset": 260, "count": 9 },
+        { "startOffset": 269, "endOffset": 295, "count": 45 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "push",
+      "ranges": [{ "startOffset": 313, "endOffset": 335, "count": 109 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "shift",
+      "ranges": [
+        { "startOffset": 348, "endOffset": 534, "count": 9 },
+        { "startOffset": 418, "endOffset": 461, "count": 5 },
+        { "startOffset": 461, "endOffset": 510, "count": 4 }
+      ],
+      "isBlockCoverage": true
+    }
+  ]
+}

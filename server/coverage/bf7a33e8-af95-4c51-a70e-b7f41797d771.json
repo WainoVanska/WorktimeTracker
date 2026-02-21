@@ -1,0 +1,19 @@
+{
+  "scriptId": "383",
+  "url": "file:///app/middlewares.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [
+        { "startOffset": 0, "endOffset": 866, "count": 1 },
+        { "startOffset": 130, "endOffset": 262, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "authenticate",
+      "ranges": [{ "startOffset": 310, "endOffset": 817, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

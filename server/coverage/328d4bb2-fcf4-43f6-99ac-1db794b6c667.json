@@ -1,0 +1,25 @@
+{
+  "scriptId": "383",
+  "url": "file:///app/middlewares.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [
+        { "startOffset": 0, "endOffset": 866, "count": 1 },
+        { "startOffset": 130, "endOffset": 262, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "authenticate",
+      "ranges": [
+        { "startOffset": 310, "endOffset": 817, "count": 3 },
+        { "startOffset": 401, "endOffset": 437, "count": 2 },
+        { "startOffset": 439, "endOffset": 522, "count": 1 },
+        { "startOffset": 522, "endOffset": 690, "count": 2 },
+        { "startOffset": 690, "endOffset": 815, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    }
+  ]
+}

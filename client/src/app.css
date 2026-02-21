@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@import "@skeletonlabs/skeleton";
+@import "@skeletonlabs/skeleton-svelte";
+@import "@skeletonlabs/skeleton/themes/cerberus";
+
+html,
+body {
+  @apply h-full;
+}
+
+body { font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; }
+button,input,textarea,select { font-family: inherit; font-size: inherit; }
+
+.content{
+  background:#f8fafc;
+  border:1px solid #e5e7eb;
+  border-radius:.75rem;
+  padding:1.25rem;
+  font-size:clamp(1rem, 2.2vw, 1.1rem);
+  line-height:1.5;
+}
+
+button,
+input[type='button'],
+input[type='submit'],
+input[type='reset'] {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  background-color: #f3f4f6 !important;
+  border: 1px solid #e5e7eb;
+  min-height:44px;
+  padding:.6rem 1rem;
+  border-radius:.5rem;
+}
+
+button:hover,
+input[type='button']:hover,
+input[type='submit']:hover,
+input[type='reset']:hover {
+  background-color: #e5e7eb !important;
+}
+
+button:focus-visible,
+input[type='button']:focus-visible,
+input[type='submit']:focus-visible,
+input[type='reset']:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline:2px solid rgba(59,130,246,.8);
+  outline-offset:2px;
+}
+
+.content form{display:flex;flex-direction:column;gap:.75rem;width:min(520px,100%);margin:0 auto}
+.content input{width:100%;min-height:44px;padding:.6rem .75rem;border-radius:.5rem}
+.content button{width:min(360px,100%);align-self:center}
+
+@media (max-width: 480px){
+  .content{padding:1rem}
+  .content button{width:100%}
+}
+
+@media (prefers-color-scheme: dark) {
+  .content{background:#a5a5a5;border-color:#1f2937}
+
+  button,
+  input[type='button'],
+  input[type='submit'],
+  input[type='reset'] {
+    background-color: #b4b4b4 !important;
+    border-color: #b4b4b4;
+  }
+
+  button:hover,
+  input[type='button']:hover,
+  input[type='submit']:hover,
+  input[type='reset']:hover {
+    background-color: #ebebeb !important;
+  }
+}

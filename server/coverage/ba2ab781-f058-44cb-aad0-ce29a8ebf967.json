@@ -1,0 +1,34 @@
+{
+  "scriptId": "389",
+  "url": "file:///app/repositories/concentrationRepository.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 1134, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "upsertUserConcentration",
+      "ranges": [
+        { "startOffset": 91, "endOffset": 880, "count": 1 },
+        { "startOffset": 259, "endOffset": 263, "count": 0 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 274, "endOffset": 290, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 304, "endOffset": 330, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "findUserConcentration",
+      "ranges": [{ "startOffset": 913, "endOffset": 1072, "count": 0 }],
+      "isBlockCoverage": false
+    }
+  ]
+}

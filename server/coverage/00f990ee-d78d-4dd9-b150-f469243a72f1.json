@@ -1,0 +1,26 @@
+{
+  "scriptId": "332",
+  "url": "file:///app/tests/auth_test.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 1881, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fn",
+      "ranges": [{ "startOffset": 250, "endOffset": 837, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fn",
+      "ranges": [{ "startOffset": 965, "endOffset": 1337, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "fn",
+      "ranges": [{ "startOffset": 1458, "endOffset": 1875, "count": 1 }],
+      "isBlockCoverage": true
+    }
+  ]
+}
